@@ -1,5 +1,7 @@
 # Grain Bill
 
+![Grain Bill: the Maltster otter weighing out a grain bill](docs/social-preview.png)
+
 Retrieval and cited answers over [Foedrum](https://github.com/EdwinBekaert/foedrum)'s code and documents, measured, and served to Claude Code as MCP tools.
 
 - **M1**: keyword search (BM25) that ranks which folders of a codebase an issue is likely to touch.
